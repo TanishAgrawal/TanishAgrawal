@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a year 1 undergraduate studying Computing and Data Science at HKU.
+I am a year 2 undergraduate studying Computing and Data Science at HKU.
 
 - 🌱 I’m currently learning AI algorithms! 
 - 👯 I’m looking to collaborate on projects with a high society facing impact. 
